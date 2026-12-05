@@ -31,11 +31,10 @@
         <button class="lang-btn" id="btnDE" onclick="setLang('de')">DE</button>
     </div>
 </div>
-
 <!-- ════════════════ ENGLISH ════════════════ -->
 <div id="content-en">
     <h1>Privacy Policy</h1>
-    <div class="updated">Last updated: October 2026</div>
+    <div class="updated">Last updated: December 2026</div>
 
     <div class="prevail-note">
         This Privacy Policy is provided in German and English. In case of any discrepancy, the German version prevails.
@@ -49,32 +48,31 @@
     <p><strong>Email confirmation:</strong> after sign-up we send a confirmation link to your email address (via Google Firebase Authentication). The app can only be used with a confirmed email address.</p>
     <p><strong>Server logs and abuse protection:</strong> when the app contacts our servers (Google Cloud Functions), Google records technical request data such as the IP address and time in server logs. To protect the service against abuse, our server also counts the daily use of AI extraction and recording downloads per internet connection. For this, the IP address is first shortened (the last part is removed) and then converted into an irreversible code (hash). The full IP address is not stored for this purpose.</p>
     <p><strong>Content:</strong> voice recordings (stored locally on your device and, when you choose to share them, uploaded to Google Firebase Cloud Storage), display names, and script text sent to Google Cloud Vertex AI for analysis.</p>
-    <p><strong>Free AI quota:</strong> the number of script characters processed by the AI, linked to a device identifier, to apply the free usage limit. No script content is stored for this.</p>
-    <p><strong>Subscription status:</strong> whether you have an active subscription, as provided by Google Play or the App Store. We do not receive your payment details.</p>
+    <p><strong>AI usage limits:</strong> the number of script characters processed by the AI, to apply the usage limits. For free use, this count is linked to your account and to an irreversible code (hash) of your email address, in which upper and lower case, any part after a "+" and, for Gmail addresses, dots are ignored. This way, several accounts that use the same mailbox share one free quota. For subscriptions, the count is linked to the subscription. No script content is stored for this.</p>
+    <p><strong>Subscriptions:</strong> to check whether a subscription is active, the app sends the purchase information that Google Play or the App Store provides on your device (a purchase token or a signed transaction) to our server, which verifies it directly with Google or Apple. We store the result: subscription status, product, expiry date, a subscription and purchase identifier, and which accounts have used the subscription (to detect sharing). We do not receive your payment details.</p>
     <p><strong>Microphone during rehearsal (optional):</strong> if you turn on auto-advance in rehearsal, the app uses your microphone only to measure the volume on your device and detect when you have finished speaking. This audio is not recorded, stored, or transmitted.</p>
 
     <h2>3. Purpose of Processing</h2>
-    <p>Your account lets you sign in, save your projects to the cloud, and access them on any device or after reinstalling. Script text is processed by Google Cloud Vertex AI (Gemini model) to extract character dialogues. Voice recordings are stored locally on your device and, when you choose to share a project, uploaded to Google Firebase Cloud Storage so that members of your project can access them. Display names identify members in shared projects. The microphone level is used solely to advance the rehearsal automatically.</p>
-
-    <h2>4. Legal Basis</h2>
-    <p>Providing your account, cloud storage, and core app functionality is based on performance of a contract (GDPR Art. 6(1)(b)). Optional processing such as AI extraction and project sharing is based on your consent (GDPR Art. 6(1)(a)), given when you accept the consent popup on first launch. Auto-advance uses the microphone only after you turn it on and grant microphone permission (GDPR Art. 6(1)(a)). Server logs, usage limits per internet connection and the free-quota counter are based on our legitimate interest in operating the service securely and preventing abuse (GDPR Art. 6(1)(f)).</p>
+    <p>Your account lets you sign in, save your projects to the cloud, and access them on any device or after reinstalling. Script text is processed by Google Cloud Vertex AI (Gemini model) to extract character dialogues. Voice recordings are stored locally on your device and, when you choose to share a project, uploaded to Google Firebase Cloud Storage so that members of your project can access them. Display names identify members in shared projects. Purchase information is used to verify subscriptions and to apply the usage limits. The microphone level is used solely to advance the rehearsal automatically.</p>
+   <h2>4. Legal Basis</h2>
+    <p>Providing your account, cloud storage, and core app functionality is based on performance of a contract (GDPR Art. 6(1)(b)). Verifying your subscription is necessary to provide the premium features you purchased (GDPR Art. 6(1)(b)). Optional processing such as AI extraction and project sharing is based on your consent (GDPR Art. 6(1)(a)), given when you accept the consent popup on first launch. Auto-advance uses the microphone only after you turn it on and grant microphone permission (GDPR Art. 6(1)(a)). Server logs, usage limits per internet connection, the free-quota counter and the detection of shared subscriptions are based on our legitimate interest in operating the service securely and preventing abuse (GDPR Art. 6(1)(f)).</p>
 
     <h2>5. Data Transfer and Storage Location</h2>
     <p>Your projects, shared project data, and voice recordings are stored on Google Cloud servers in Europe (Google Firebase Realtime Database and Cloud Storage, region europe-west1, Belgium). Script text is sent through our server functions (Google Cloud Functions, europe-west1) and processed by Google Cloud Vertex AI within the European Union.</p>
     <p>Account data (email address and sign-in information) is processed by Google Firebase Authentication, which runs exclusively in data centers in the United States. Google LLC is certified under the EU-U.S. Data Privacy Framework, for which the European Commission has determined an adequate level of data protection; Google's data processing terms additionally include Standard Contractual Clauses.</p>
     <p>Google acts as our data processor under its data processing terms (Firebase Data Processing and Security Terms and Google Cloud Data Processing Addendum).</p>
-    <p><strong>Voice recordings:</strong> recordings stay on your device unless you upload them to a shared project. Uploaded recordings are stored in Google Cloud Storage in Europe (europe-west1, Belgium) and are available to the members of that project. Google stores them only on our behalf and according to our instructions (as our data processor). Google does not use them for its own purposes, such as advertising or training AI models, and does not sell them. Recordings are never sent to AI services. You can delete them at any time by deleting the project or your account.</p>
+    <p><strong>Subscription checks:</strong> to verify a subscription, our server contacts Google Play (Google LLC) or Apple's App Store (Apple Inc.) and sends them the purchase information described above. Google and Apple process your purchase as independent controllers under their own privacy policies.</p>
+    <p><strong>Voice recordings:</strong> recordings stay on your device unless you upload them to a shared project. Uploaded recordings are stored in Google Cloud Storage in Europe (europe-west1, Belgium) and are available to the members of that project. Google stores them only on our behalf and according to our instructions (as our data processor). Google does not use them for its own purposes, such as advertising or training AI models, and does not sell them. Recordings are never sent to AI services. You can delete them at any time by deleting the project or your account. If the project owner removes you from a project, your recordings for your role in that project are deleted. Members who downloaded recordings to their own devices may keep these copies there.</p>
 
     <h2>6. Data Retention</h2>
-    <p>Account data: until you delete your account. Sign-in IP addresses: kept by Firebase Authentication for a few weeks for security purposes. Local data: until you delete it. Shared project data and uploaded recordings: until the project owner deletes the project, or until you delete your own data. Server logs: kept by Google Cloud for about 30 days. Usage counters per internet connection (shortened, hashed IP address): deleted after 2 days at the latest.</p>
+    <p>Account data: until you delete your account. Sign-in IP addresses: kept by Firebase Authentication for a few weeks for security purposes. Local data: until you delete it. Shared project data and uploaded recordings: until the project owner deletes the project or removes you from it, or until you delete your own data. Subscription records: as long as needed to verify the subscription and prevent misuse, and no longer than 12 months after the subscription has ended. Server logs: kept by Google Cloud for about 30 days. Usage counters per internet connection (shortened, hashed IP address): deleted after 2 days at the latest.</p>
     <p>When data is deleted, it is removed from our active systems immediately, including the associated recording files. Residual copies in Google's backup systems are erased automatically within 180 days.</p>
     <p>Vertex AI: script text is not used to train AI models. Google may cache requests temporarily to provide the service, after which they are discarded.</p>
 
     <h2>7. Your Rights</h2>
     <p>You have the right to access, rectify, erase, restrict processing, data portability, and object to processing of your personal data. You can withdraw consent at any time.</p>
-
-    <h2>8. Data Deletion</h2>
-    <p>You can delete your account and all your data anytime from Settings &rarr; Delete All My Data (you confirm with your password). This permanently deletes your account, all local data on that device, and your data from our servers, including any uploaded recordings. If you can't access the app, email <a href="mailto:support@rehearsaiapp.com">support@rehearsaiapp.com</a> and we'll delete your account within 30 days. Details: <a href="delete.html">Data Deletion page</a>.</p>
+   <h2>8. Data Deletion</h2>
+    <p>You can delete your account and all your data anytime from Settings &rarr; Delete All My Data (you confirm with your password). This permanently deletes your account, all local data on that device, and your data from our servers, including any uploaded recordings. Usage counters and subscription records may be kept as described in sections 6 and 11. If you can't access the app, email <a href="mailto:support@rehearsaiapp.com">support@rehearsaiapp.com</a> and we'll delete your account within 30 days. Details: <a href="delete.html">Data Deletion page</a>.</p>
 
     <h2>9. Automated Decision-Making</h2>
     <p>The app uses AI (Google Cloud Vertex AI) to extract dialogues from scripts. This is a text processing function and does not involve profiling or automated decisions affecting your rights.</p>
@@ -83,14 +81,13 @@
     <p>Subscriptions are managed through Google Play (Android) and the App Store (iOS). You can cancel anytime in your device's subscription settings. Access continues until the end of the current billing period. Refund requests are handled by Google or Apple respectively. Deleting your account does not cancel a subscription; please cancel it in Google Play or the App Store.</p>
 
     <h2>11. Account and Device IDs</h2>
-    <p>Account identifiers and device IDs of removed members may be retained to prevent unauthorized re-access to shared projects. The free-quota counter (a character count linked to a device identifier, without any script content) may be kept after account deletion to prevent abuse of the free tier.</p>
+    <p>Account identifiers and device IDs of removed members may be retained to prevent unauthorized re-access to shared projects. The free-quota counter (a character count linked to an irreversible code of your email address or to a device identifier, without any script content) may be kept after account deletion to prevent abuse of the free tier.</p>
 
     <h2>12. Changes</h2>
     <p>We may update this policy. Changes take effect when published on this page.</p>
 
     <h2>13. Contact</h2>
     <p>For questions about your data, please use our <a href="index.html#contact">Contact Form</a> or email <a href="mailto:support@rehearsaiapp.com">support@rehearsaiapp.com</a>.</p>
-
     <h2>14. Supervisory Authority</h2>
     <p>You have the right to lodge a complaint with a data protection supervisory authority.</p>
 
@@ -100,7 +97,7 @@
 <!-- ════════════════ GERMAN (authoritative) ════════════════ -->
 <div id="content-de" style="display:none;">
     <h1>Datenschutzerklärung</h1>
-    <div class="updated">Zuletzt aktualisiert: Oktober 2026</div>
+    <div class="updated">Zuletzt aktualisiert: Dezember 2026</div>
 
     <div class="prevail-note">
         Diese Datenschutzerklärung wird in deutscher und englischer Sprache bereitgestellt. Im Falle von Widersprüchen ist die deutsche Fassung maßgeblich.
@@ -114,24 +111,23 @@
     <p><strong>E-Mail-Bestätigung:</strong> Nach der Registrierung senden wir einen Bestätigungslink an Ihre E-Mail-Adresse (über Google Firebase Authentication). Die App kann nur mit einer bestätigten E-Mail-Adresse genutzt werden.</p>
     <p><strong>Server-Protokolle und Missbrauchsschutz:</strong> Wenn die App unsere Server (Google Cloud Functions) kontaktiert, erfasst Google technische Anfragedaten wie IP-Adresse und Zeitpunkt in Server-Protokollen. Zum Schutz des Dienstes vor Missbrauch zählt unser Server außerdem die tägliche Nutzung der KI-Extraktion und der Aufnahme-Downloads pro Internetanschluss. Dazu wird die IP-Adresse zunächst gekürzt (der letzte Teil wird entfernt) und anschließend in einen nicht umkehrbaren Code (Hash) umgewandelt. Die vollständige IP-Adresse wird hierfür nicht gespeichert.</p>
     <p><strong>Inhalte:</strong> Sprachaufnahmen (lokal auf Ihrem Gerät gespeichert und, wenn Sie diese teilen, zu Google Firebase Cloud Storage hochgeladen), Anzeigenamen sowie Skripttexte, die zur Analyse an Google Cloud Vertex AI gesendet werden.</p>
-    <p><strong>Kostenloses KI-Kontingent:</strong> die Anzahl der von der KI verarbeiteten Skriptzeichen, verknüpft mit einer Gerätekennung, um das kostenlose Nutzungslimit anzuwenden. Skriptinhalte werden dafür nicht gespeichert.</p>
-    <p><strong>Abonnementstatus:</strong> ob Sie ein aktives Abonnement haben, wie von Google Play bzw. dem App Store bereitgestellt. Ihre Zahlungsdaten erhalten wir nicht.</p>
+    <p><strong>KI-Nutzungsgrenzen:</strong> die Anzahl der von der KI verarbeiteten Skriptzeichen, um die Nutzungsgrenzen anzuwenden. Bei kostenloser Nutzung ist dieser Zähler mit Ihrem Konto und einem nicht umkehrbaren Code (Hash) Ihrer E-Mail-Adresse verknüpft, bei dem Groß- und Kleinschreibung, ein Teil nach einem „+“ sowie bei Gmail-Adressen Punkte unberücksichtigt bleiben. So teilen sich mehrere Konten mit demselben Postfach ein kostenloses Kontingent. Bei Abonnements ist der Zähler mit dem Abonnement verknüpft. Skriptinhalte werden dafür nicht gespeichert.</p>
+    <p><strong>Abonnements:</strong> Um zu prüfen, ob ein Abonnement aktiv ist, sendet die App die Kaufinformationen, die Google Play bzw. der App Store auf Ihrem Gerät bereitstellt (ein Kauf-Token bzw. eine signierte Transaktion), an unseren Server, der sie direkt bei Google bzw. Apple überprüft. Wir speichern das Ergebnis: Abonnementstatus, Produkt, Ablaufdatum, eine Abonnement- und Kaufkennung sowie, welche Konten das Abonnement genutzt haben (um eine Weitergabe zu erkennen). Ihre Zahlungsdaten erhalten wir nicht.</p>
     <p><strong>Mikrofon während der Probe (optional):</strong> Wenn Sie in der Probe das automatische Weiterschalten aktivieren, nutzt die App Ihr Mikrofon ausschließlich, um auf Ihrem Gerät die Lautstärke zu messen und zu erkennen, wann Sie zu Ende gesprochen haben. Dieser Ton wird weder aufgenommen noch gespeichert oder übertragen.</p>
-
     <h2>3. Zweck der Verarbeitung</h2>
-    <p>Ihr Konto ermöglicht Ihnen, sich anzumelden, Ihre Projekte in der Cloud zu speichern und von jedem Gerät oder nach einer Neuinstallation darauf zuzugreifen. Skripttext wird von Google Cloud Vertex AI (Gemini-Modell) verarbeitet, um Charakterdialoge zu extrahieren. Sprachaufnahmen werden lokal auf Ihrem Gerät gespeichert und, wenn Sie ein Projekt teilen, zu Google Firebase Cloud Storage hochgeladen, damit Mitglieder Ihres Projekts darauf zugreifen können. Anzeigenamen dienen zur Identifizierung von Mitgliedern in geteilten Projekten. Der Mikrofonpegel dient ausschließlich dazu, die Probe automatisch fortzusetzen.</p>
+    <p>Ihr Konto ermöglicht Ihnen, sich anzumelden, Ihre Projekte in der Cloud zu speichern und von jedem Gerät oder nach einer Neuinstallation darauf zuzugreifen. Skripttext wird von Google Cloud Vertex AI (Gemini-Modell) verarbeitet, um Charakterdialoge zu extrahieren. Sprachaufnahmen werden lokal auf Ihrem Gerät gespeichert und, wenn Sie ein Projekt teilen, zu Google Firebase Cloud Storage hochgeladen, damit Mitglieder Ihres Projekts darauf zugreifen können. Anzeigenamen dienen zur Identifizierung von Mitgliedern in geteilten Projekten. Kaufinformationen dienen der Überprüfung von Abonnements und der Anwendung der Nutzungsgrenzen. Der Mikrofonpegel dient ausschließlich dazu, die Probe automatisch fortzusetzen.</p>
 
     <h2>4. Rechtsgrundlage</h2>
-    <p>Die Bereitstellung Ihres Kontos, des Cloud-Speichers und der grundlegenden App-Funktionen erfolgt zur Erfüllung eines Vertrags (Art. 6 Abs. 1 lit. b DSGVO). Optionale Verarbeitungen wie die KI-gestützte Extraktion und das Teilen von Projekten erfolgen auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die Sie beim Akzeptieren des Einwilligungs-Hinweises beim ersten Start erteilen. Das automatische Weiterschalten nutzt das Mikrofon erst, nachdem Sie es aktivieren und den Mikrofonzugriff erlauben (Art. 6 Abs. 1 lit. a DSGVO). Server-Protokolle, Nutzungsgrenzen pro Internetanschluss und der Zähler für das kostenlose Kontingent beruhen auf unserem berechtigten Interesse an einem sicheren Betrieb des Dienstes und an der Verhinderung von Missbrauch (Art. 6 Abs. 1 lit. f DSGVO).</p>
+    <p>Die Bereitstellung Ihres Kontos, des Cloud-Speichers und der grundlegenden App-Funktionen erfolgt zur Erfüllung eines Vertrags (Art. 6 Abs. 1 lit. b DSGVO). Die Überprüfung Ihres Abonnements ist erforderlich, um die von Ihnen gekauften Premium-Funktionen bereitzustellen (Art. 6 Abs. 1 lit. b DSGVO). Optionale Verarbeitungen wie die KI-gestützte Extraktion und das Teilen von Projekten erfolgen auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die Sie beim Akzeptieren des Einwilligungs-Hinweises beim ersten Start erteilen. Das automatische Weiterschalten nutzt das Mikrofon erst, nachdem Sie es aktivieren und den Mikrofonzugriff erlauben (Art. 6 Abs. 1 lit. a DSGVO). Server-Protokolle, Nutzungsgrenzen pro Internetanschluss, der Zähler für das kostenlose Kontingent und die Erkennung weitergegebener Abonnements beruhen auf unserem berechtigten Interesse an einem sicheren Betrieb des Dienstes und an der Verhinderung von Missbrauch (Art. 6 Abs. 1 lit. f DSGVO).</p>
 
     <h2>5. Datenübermittlung und Speicherort</h2>
     <p>Ihre Projekte, Daten geteilter Projekte und Sprachaufnahmen werden auf Google-Cloud-Servern in Europa gespeichert (Google Firebase Realtime Database und Cloud Storage, Region europe-west1, Belgien). Skripttext wird über unsere Serverfunktionen (Google Cloud Functions, europe-west1) übermittelt und von Google Cloud Vertex AI innerhalb der Europäischen Union verarbeitet.</p>
     <p>Kontodaten (E-Mail-Adresse und Anmeldeinformationen) werden von Google Firebase Authentication verarbeitet, das ausschließlich in Rechenzentren in den USA betrieben wird. Google LLC ist unter dem EU-U.S. Data Privacy Framework zertifiziert, für das die Europäische Kommission ein angemessenes Datenschutzniveau festgestellt hat; die Datenverarbeitungsbedingungen von Google enthalten zusätzlich Standardvertragsklauseln.</p>
     <p>Google handelt als unser Auftragsverarbeiter auf Grundlage seiner Auftragsverarbeitungsbedingungen (Firebase Data Processing and Security Terms und Google Cloud Data Processing Addendum).</p>
-    <p><strong>Sprachaufnahmen:</strong> Aufnahmen bleiben auf Ihrem Gerät, solange Sie sie nicht in ein geteiltes Projekt hochladen. Hochgeladene Aufnahmen werden in Google Cloud Storage in Europa (europe-west1, Belgien) gespeichert und stehen den Mitgliedern dieses Projekts zur Verfügung. Google speichert sie ausschließlich in unserem Auftrag und nach unseren Weisungen (als unser Auftragsverarbeiter). Google nutzt sie nicht für eigene Zwecke, etwa für Werbung oder das Training von KI-Modellen, und verkauft sie nicht. Aufnahmen werden niemals an KI-Dienste gesendet. Sie können sie jederzeit löschen, indem Sie das Projekt oder Ihr Konto löschen.</p>
-
+    <p><strong>Abonnementprüfung:</strong> Zur Überprüfung eines Abonnements kontaktiert unser Server Google Play (Google LLC) bzw. den App Store von Apple (Apple Inc.) und übermittelt die oben beschriebenen Kaufinformationen. Google und Apple verarbeiten Ihren Kauf als eigenständige Verantwortliche nach ihren eigenen Datenschutzbestimmungen.</p>
+    <p><strong>Sprachaufnahmen:</strong> Aufnahmen bleiben auf Ihrem Gerät, solange Sie sie nicht in ein geteiltes Projekt hochladen. Hochgeladene Aufnahmen werden in Google Cloud Storage in Europa (europe-west1, Belgien) gespeichert und stehen den Mitgliedern dieses Projekts zur Verfügung. Google speichert sie ausschließlich in unserem Auftrag und nach unseren Weisungen (als unser Auftragsverarbeiter). Google nutzt sie nicht für eigene Zwecke, etwa für Werbung oder das Training von KI-Modellen, und verkauft sie nicht. Aufnahmen werden niemals an KI-Dienste gesendet. Sie können sie jederzeit löschen, indem Sie das Projekt oder Ihr Konto löschen. Wenn der Projektinhaber Sie aus einem Projekt entfernt, werden Ihre Aufnahmen für Ihre Rolle in diesem Projekt gelöscht. Mitglieder, die Aufnahmen auf ihre eigenen Geräte heruntergeladen haben, können diese Kopien dort behalten.</p>
     <h2>6. Speicherdauer</h2>
-    <p>Kontodaten: bis Sie Ihr Konto löschen. IP-Adressen bei der Anmeldung: werden von Firebase Authentication aus Sicherheitsgründen einige Wochen gespeichert. Lokale Daten: bis Sie diese löschen. Daten geteilter Projekte und hochgeladene Aufnahmen: bis der Projektinhaber das Projekt löscht oder bis Sie Ihre eigenen Daten löschen. Server-Protokolle: werden von Google Cloud etwa 30 Tage gespeichert. Nutzungszähler pro Internetanschluss (gekürzte, gehashte IP-Adresse): werden spätestens nach 2 Tagen gelöscht.</p>
+    <p>Kontodaten: bis Sie Ihr Konto löschen. IP-Adressen bei der Anmeldung: werden von Firebase Authentication aus Sicherheitsgründen einige Wochen gespeichert. Lokale Daten: bis Sie diese löschen. Daten geteilter Projekte und hochgeladene Aufnahmen: bis der Projektinhaber das Projekt löscht oder Sie daraus entfernt, oder bis Sie Ihre eigenen Daten löschen. Abonnementdaten: solange sie zur Überprüfung des Abonnements und zur Verhinderung von Missbrauch erforderlich sind, höchstens 12 Monate nach Ende des Abonnements. Server-Protokolle: werden von Google Cloud etwa 30 Tage gespeichert. Nutzungszähler pro Internetanschluss (gekürzte, gehashte IP-Adresse): werden spätestens nach 2 Tagen gelöscht.</p>
     <p>Beim Löschen werden die Daten einschließlich der zugehörigen Aufnahmedateien sofort aus unseren aktiven Systemen entfernt. Restkopien in den Backup-Systemen von Google werden automatisch innerhalb von 180 Tagen gelöscht.</p>
     <p>Vertex AI: Skripttexte werden nicht zum Training von KI-Modellen verwendet. Google kann Anfragen zur Bereitstellung des Dienstes vorübergehend zwischenspeichern; danach werden sie verworfen.</p>
 
@@ -139,8 +135,7 @@
     <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit sowie das Recht, der Verarbeitung Ihrer personenbezogenen Daten zu widersprechen. Sie können Ihre Einwilligung jederzeit widerrufen.</p>
 
     <h2>8. Datenlöschung</h2>
-    <p>Sie können Ihr Konto und alle Ihre Daten jederzeit unter Einstellungen &rarr; Alle meine Daten löschen entfernen (Bestätigung mit Ihrem Passwort). Dadurch werden Ihr Konto, alle lokalen Daten auf diesem Gerät sowie Ihre Daten auf unseren Servern einschließlich hochgeladener Aufnahmen dauerhaft gelöscht. Falls Sie keinen Zugriff auf die App haben, schreiben Sie an <a href="mailto:support@rehearsaiapp.com">support@rehearsaiapp.com</a>; wir löschen Ihr Konto innerhalb von 30 Tagen. Details: <a href="delete.html">Seite zur Datenlöschung</a>.</p>
-
+    <p>Sie können Ihr Konto und alle Ihre Daten jederzeit unter Einstellungen &rarr; Alle meine Daten löschen entfernen (Bestätigung mit Ihrem Passwort). Dadurch werden Ihr Konto, alle lokalen Daten auf diesem Gerät sowie Ihre Daten auf unseren Servern einschließlich hochgeladener Aufnahmen dauerhaft gelöscht. Nutzungszähler und Abonnementdaten können wie in den Abschnitten 6 und 11 beschrieben gespeichert bleiben. Falls Sie keinen Zugriff auf die App haben, schreiben Sie an <a href="mailto:support@rehearsaiapp.com">support@rehearsaiapp.com</a>; wir löschen Ihr Konto innerhalb von 30 Tagen. Details: <a href="delete.html">Seite zur Datenlöschung</a>.</p>
     <h2>9. Automatisierte Entscheidungsfindung</h2>
     <p>Die App verwendet KI (Google Cloud Vertex AI), um Dialoge aus Skripten zu extrahieren. Dies ist eine Textverarbeitungsfunktion und umfasst kein Profiling oder automatisierte Entscheidungen, die Ihre Rechte beeinträchtigen.</p>
 
@@ -148,11 +143,10 @@
     <p>Abonnements werden über Google Play (Android) und den App Store (iOS) verwaltet. Sie können jederzeit in den Abonnement-Einstellungen Ihres Geräts kündigen. Der Zugriff bleibt bis zum Ende des aktuellen Abrechnungszeitraums bestehen. Erstattungsanfragen werden von Google bzw. Apple bearbeitet. Das Löschen Ihres Kontos kündigt kein Abonnement; bitte kündigen Sie es in Google Play bzw. im App Store.</p>
 
     <h2>11. Konto- und Gerätekennungen</h2>
-    <p>Konto-IDs und Gerätekennungen entfernter Mitglieder können gespeichert werden, um einen unbefugten erneuten Zugriff auf geteilte Projekte zu verhindern. Der Zähler für das kostenlose Kontingent (eine Zeichenanzahl, verknüpft mit einer Gerätekennung, ohne Skriptinhalte) kann nach der Kontolöschung gespeichert bleiben, um Missbrauch des kostenlosen Angebots zu verhindern.</p>
+    <p>Konto-IDs und Gerätekennungen entfernter Mitglieder können gespeichert werden, um einen unbefugten erneuten Zugriff auf geteilte Projekte zu verhindern. Der Zähler für das kostenlose Kontingent (eine Zeichenanzahl, verknüpft mit einem nicht umkehrbaren Code Ihrer E-Mail-Adresse oder mit einer Gerätekennung, ohne Skriptinhalte) kann nach der Kontolöschung gespeichert bleiben, um Missbrauch des kostenlosen Angebots zu verhindern.</p>
 
     <h2>12. Änderungen</h2>
     <p>Wir können diese Datenschutzerklärung aktualisieren. Änderungen treten mit der Veröffentlichung auf dieser Seite in Kraft.</p>
-
     <h2>13. Kontakt</h2>
     <p>Bei Fragen zu Ihren Daten nutzen Sie bitte unser <a href="index.html#contact">Kontaktformular</a> oder schreiben Sie an <a href="mailto:support@rehearsaiapp.com">support@rehearsaiapp.com</a>.</p>
 
@@ -161,7 +155,6 @@
 
     <a href="index.html" class="back-link">&larr; Zurück zu RehearsAI</a>
 </div>
-
 <script>
 function setLang(lang) {
     document.getElementById('content-en').style.display = lang === 'en' ? 'block' : 'none';
